@@ -1,6 +1,6 @@
 Since it will take a lot of time to write templates, it makes sense to configure our Vim environment to help out with that -- specifically with default tab settings and syntax highlighting.
 
-1. Grab a preconfigured .vimrc
+Grab a preconfigured .vimrc
 
 `curl https://raw.githubusercontent.com/linuxacademy/content-hashicorp-packer/master/env/vimrc -o ~/.vimrc`
 
