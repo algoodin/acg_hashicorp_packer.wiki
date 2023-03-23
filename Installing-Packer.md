@@ -25,7 +25,11 @@ Move the binary to a location on the desired user's $PATH (or just /usr/bin/).
 
 `packer --help`
 
-5. Build images
+5. Optional: Cleanup zip file
+
+`rm packer.zip`
+
+6. Build images
 You can now get started building images!
 
 
@@ -54,7 +58,11 @@ From here, you can either move the binary to your path `echo $PATH` or, if you w
 
 `packer --help`
 
-5. Build images
+5. Optional: Cleanup zip file
+
+`rm packer.zip`
+
+6. Build images
 You can now get started building images!
 
 
