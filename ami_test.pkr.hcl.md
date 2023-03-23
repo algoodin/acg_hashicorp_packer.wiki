@@ -1,9 +1,11 @@
 # 1. Edit the file with credentials
 
-Just like the JSON file, the lab had me input unique credentials before I could build it
+Update the variables to use the access key, secret key, subnet ID, and security group.
 
 # 2. Build the image
 
 You cannot run validate on an HCL file. Instead, you just run `packer build .`
 
-# 3. Check that AMI was successfully built in AWS Management Console
+# 3. Verify image was successfully built
+
+To confirm it was successfully created, log in to the AWS console using the credentials provided on the lab page, and then navigate to EC2 > AMIs. You should see it listed there.
