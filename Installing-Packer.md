@@ -19,7 +19,7 @@ Use unzip to expand the file, providing us a single binary file called packer.
 3. Move binary
 Move the binary to a location on the desired user's $PATH (or just /usr/bin/).
 
-`sudo mv packer /usr/bin`
+`sudo mv packer /usr/bin/`
 
 4. Test the packer command
 
